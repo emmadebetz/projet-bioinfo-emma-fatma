@@ -1,6 +1,5 @@
 # CY-Antibio-Tech project
 # Reads the lab data, creates 3 CSV files and 3 graphs.
-# Conforms to the Bio-Modelisation course: only tools seen in class
 # (variables, branches, lists, split, functions, loops, f-strings, matplotlib).
 
 import math
